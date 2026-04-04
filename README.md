@@ -1,4 +1,4 @@
-# 🔒 Credit Card Fraud Detection System
+# Credit Card Fraud Detection System
 
 A comprehensive machine learning-based fraud detection system with real-time prediction capabilities, analytics dashboard, and transaction storage.
 
@@ -7,7 +7,7 @@ A comprehensive machine learning-based fraud detection system with real-time pre
 ![React](https://img.shields.io/badge/React-18-blue)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
-## 🎯 Project Overview
+## Project Overview
 
 This system detects fraudulent credit card transactions using machine learning models. It provides:
 - **Real-time fraud prediction** via REST API
@@ -16,7 +16,7 @@ This system detects fraudulent credit card transactions using machine learning m
 - **Batch processing** for CSV file uploads
 - **Model comparison** (Logistic Regression, Random Forest, XGBoost)
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 User → React UI → Flask API → ML Model
@@ -44,7 +44,7 @@ User → React UI → Flask API → ML Model
 - Random Forest
 - XGBoost
 
-## 📊 Dataset
+## Dataset
 
 The system uses the [Kaggle Credit Card Fraud Detection Dataset](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud).
 
@@ -54,7 +54,7 @@ The system uses the [Kaggle Credit Card Fraud Detection Dataset](https://www.kag
 - Highly imbalanced (~0.17% fraud cases)
 - No missing values
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -62,7 +62,7 @@ The system uses the [Kaggle Credit Card Fraud Detection Dataset](https://www.kag
 - Node.js 16+
 - npm or yarn
 
-### ⚡ One-Command Setup (Optional)
+### One-Command Setup (Optional)
 
 If you prefer automated setup:
 
@@ -122,7 +122,7 @@ chmod +x setup.sh
    ```
    The dashboard will open at `http://localhost:3000`
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Card Fraudulent Detector/
@@ -146,7 +146,7 @@ Card Fraudulent Detector/
     └── package.json
 ```
 
-## 🔌 API Endpoints
+## API Endpoints
 
 ### `GET /health`
 Health check endpoint.
@@ -224,7 +224,7 @@ Get analytics data.
 }
 ```
 
-## 📈 Model Performance
+## Model Performance
 
 The system trains and compares three models:
 
@@ -238,7 +238,7 @@ The system trains and compares three models:
 
 The best model (typically XGBoost) is automatically selected and saved.
 
-## 🎨 Features
+## Features
 
 ### Dashboard Features
 - ✅ Real-time fraud prediction
@@ -257,7 +257,7 @@ The best model (typically XGBoost) is automatically selected and saved.
 - ✅ CORS enabled
 - ✅ Batch processing
 
-## 🧪 Testing
+## Testing
 
 ### Test Single Prediction
 ```bash
@@ -277,7 +277,7 @@ curl -X POST http://localhost:5000/predict \
 curl http://localhost:5000/health
 ```
 
-## 🚢 Deployment
+## Deployment
 
 ### Backend Deployment (Render/Railway/Heroku)
 
@@ -347,7 +347,7 @@ result = response.json()
 print(f"Fraud: {result['is_fraud']}, Probability: {result['fraud_probability']}")
 ```
 
-## 🔧 Configuration
+## Configuration
 
 Edit `config.py` to customize:
 - Database path
@@ -355,7 +355,7 @@ Edit `config.py` to customize:
 - API host and port
 - Feature columns
 
-## 📊 Exploratory Data Analysis
+## Exploratory Data Analysis
 
 Run the Jupyter notebook `phase1_eda.ipynb` to:
 - Analyze dataset statistics
@@ -363,7 +363,7 @@ Run the Jupyter notebook `phase1_eda.ipynb` to:
 - Check correlations
 - Understand data imbalance
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Model not found error
 - Run `python train_model.py` to train and save the model
@@ -380,7 +380,7 @@ Run the Jupyter notebook `phase1_eda.ipynb` to:
 - Change port in `config.py` or `app.py`
 - Update frontend API URL accordingly
 
-## 🔮 Future Improvements
+## Future Improvements
 
 - [ ] Add authentication and user management
 - [ ] Implement model retraining pipeline
@@ -393,15 +393,15 @@ Run the Jupyter notebook `phase1_eda.ipynb` to:
 - [ ] Unit and integration tests
 - [ ] Performance monitoring
 
-## 📄 License
+## License
 
 This project is open source and available under the MIT License.
 
-## 👥 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
-## 📧 Contact
+## Contact
 
 For questions or issues, please open an issue on GitHub.
 
